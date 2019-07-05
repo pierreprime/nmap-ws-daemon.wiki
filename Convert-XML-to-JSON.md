@@ -12,7 +12,7 @@ $ xml2json -t xml2json -o file.json file.xml
 or
 $ xml2json -t json2xml -o file.xml file.json
 ```
-Installation via pip :
+Without -o flag it will write to stdout. Installation via pip :
 ```
 pip install https://github.com/hay/xml2json/zipball/master
 ```
